@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/healthchecks/healthchecks.tsx","./src/components/tenancymanagement/tenancymanagement.tsx","./src/services/api.ts","./src/services/healthchecks.ts","./src/types/index.ts"],"version":"5.9.3"}
